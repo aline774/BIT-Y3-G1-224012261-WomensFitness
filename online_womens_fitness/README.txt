@@ -32,6 +32,8 @@ FEATURES
 - Trainer weekly workout creation
 - Per-member workout completion and progress percentage
 - Responsive layout for mobile and desktop
+# DEMO VIDEO
+youtube:https://youtu.be/xwmTFMsZcyk
 
 DATABASE TABLES
 - users
